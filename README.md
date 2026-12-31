@@ -192,6 +192,41 @@ cd ~/Downloads
 video-download "https://www.youtube.com/watch?v=..."
 ```
 
+## Atualização
+
+O YouTube muda com frequência e o `yt-dlp` recebe correções quase diariamente. Se aparecerem erros como `Only images are available`, falha no desafio JavaScript, `Requested format is not available` ou `n challenge solving failed`, atualize primeiro o pacote:
+
+### Instalado com `pipx`
+
+```bash
+pipx upgrade video-download-yt
+```
+
+Se a instalação foi feita diretamente do GitHub, reinstale forçando a atualização:
+
+```bash
+pipx install --force git+https://github.com/Mikaelnotfound/video-download-yt.git
+```
+
+### Instalado com `uv`
+
+```bash
+uv tool upgrade video-download-yt
+```
+
+### Instalado a partir do código local
+
+```bash
+git pull
+pipx install --force .
+```
+
+Você pode conferir a versão do `yt-dlp` usada pelo pacote com:
+
+```bash
+pipx runpip video-download-yt show yt-dlp
+```
+
 ## Uso
 
 Baixar vídeo e áudio separado:
