@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "video-download-yt"
-version = "0.2.0"
+version = "0.2.1"
 description = "Baixa vídeos e áudios do YouTube com yt-dlp"
 readme = "README.md"
 requires-python = ">=3.11"
